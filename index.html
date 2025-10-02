@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="lv">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Mūzikas stunda — prezentācija (5. klase)</title>
+  <style>
+    :root{--accent:#2b6cb0;--muted:#666}
+    body{font-family:system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial;line-height:1.4;margin:0;padding:0;background:#fafafa;color:#111}
+    header{background:linear-gradient(90deg,#e6f0fb,white);padding:20px;border-bottom:2px solid #e6eef8}
+    .container{max-width:980px;margin:18px auto;padding:18px}
+    h1{margin:0 0 6px;font-size:1.6rem}
+    p.lead{color:var(--muted);margin:0 0 12px}
+    .card{background:white;border-radius:10px;padding:14px;margin:12px 0;box-shadow:0 6px 18px rgba(20,30,50,0.06)}
+    .row{display:flex;gap:12px;flex-wrap:wrap}
+    .col{flex:1;min-width:240px}
+    button, .btn{background:var(--accent);color:white;border:none;padding:8px 10px;border-radius:8px;cursor:pointer}
+    button.secondary{background:#666}
+    .controls{display:flex;gap:8px;flex-wrap:wrap}
+    ul{padding-left:1.2rem}
+    label{font-weight:600}
+    .note{font-size:0.9rem;color:var(--muted)}
+    .center{text-align:center}
+    footer{padding:12px;text-align:center;color:var(--muted);font-size:0.9rem}
+    .examples img{max-width:100%;height:auto;border-radius:8px}
+    .prompt{background:#f4f8ff;padding:8px;border-radius:6px;margin:8px 0}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1></h1>
+      <p class="lead"></p>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- I. Diskusija -->
+    <section class="card" id="diskusija">
+      <h2>1) Diskusija — <span style="color:var(--accent)">Kas ir mūzika mums?</span></h2>
+      <p></p>
+      <div class="row">
+        <div class="col">
+          <div class="prompt">Kā mūzika liek jums justies?</div>
+          <div class="prompt">Kur jūs dzirdat mūziku ikdienā?</div>
+          <div class="prompt">Kurš ir jūsu mīļākais instruments un kāpēc?</div>
+        </div>
+        <div class="col">
+          <p class="note"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- II. Mūzikas detektīvi -->
+    <section class="card" id="detektivi">
+      <h2>2) Mūzikas detektīvi</h2>
+      <p></p>
+      <div class="controls">
+        <a class="btn" href="" target="_blank" rel="noopener">1</a>
+        <a class="btn" href="#" target="_blank" rel="noopener">2</a>
+        <a class="btn" href="https://soundcloud.com/gnr_nerd/nirvana-smells-like-teen-1?si=9296820918b24ec18b48095caf3d1229&utm_source=clipboard&utm_medium=text&utm_campaign=social_sharing" target="_blank" rel="noopener">3</a>
+        <a class="btn" href="#" target="_blank" rel="noopener">4</a>
+        <a class="btn" href="#" target="_blank" rel="noopener">5</a>
+      </div>
+      <p class="note">Piezīme: aizvieto href="#" ar faktiskiem saites URL uz piemēriem. Šīs pogas vairs neatskaņo skaņu iekš prezentācijas — atver jaunu cilni, kur var parādīt pilnu klipu vai audio.</p>
+    </section>
+
+    <!-- III. Filmas emocijas eksperiments -->
+    <section class="card" id="filma">
+      <h2>3) Eksperiments — <span style="color:var(--accent)">Kā mūzika ietekmē emocijas filmā</span></h2>
+      <p>Šeit ir vieta sešiem video — pievieno tos tieši HTML kodā vai ar savu skriptu.</p>
+      <div class="row">
+        <div class="col">
+          <label>1) Video:</label>
+          <video id="v1" width="320" controls style="background:#000;border-radius:6px;margin-top:6px"></video>
+        </div>
+        <div class="col">
+          <label>2) Video:</label>
+          <video id="v2" width="320" controls style="background:#000;border-radius:6px;margin-top:6px"></video>
+        </div>
+        <div class="col">
+          <label>3) Video:</label>
+          <video id="v3" width="320" controls style="background:#000;border-radius:6px;margin-top:6px"></video>
+        </div>
+        <div class="col">
+          <label>4) Video:</label>
+          <video id="v4" width="320" controls style="background:#000;border-radius:6px;margin-top:6px"></video>
+        </div>
+        <div class="col">
+          <label>5) Video:</label>
+          <video id="v5" width="320" controls style="background:#000;border-radius:6px;margin-top:6px"></video>
+        </div>
+        <div class="col">
+          <label>6) Video:</label>
+          <video id="v6" width="320" controls style="background:#000;border-radius:6px;margin-top:6px"></video>
+        </div>
+      </div>
+      <p class="note">Lūdzu: fonu mūziku vari atskaņot ar atsevišķu atskaņotāju vai citā cilnē. Šī sadaļa ir paredzēta 6 video demonstrēšanai.</p>
+    </section>
+
+    <!-- IV. SSTV -->
+    <section class="card" id="sstv">
+      <h2>4) SSTV — <span style="color:var(--accent)">Slow-Scan Television</span></h2>
+      <p>SSTV ir veids, kā attēlus sūta pa radio, pārvēršot attēla rindošanā signālu, ko var ierakstīt kā audio un pēc tam dekodēt atpakaļ par attēlu.</p>
+      <div class="row">
+        <div class="col">
+          <p class="note">Īss skolotāja teikums (kā ieteikums):</p>
+          <ul>
+            <li>SSTV izmanto radio entuziasti — attēli tiek pārraidīti kā skaņas signāls.</li>
+            <li>Piemēram, cilvēki radio hobi var nosūtīt viens otram attēlus no kosmosa vai zemes.</li>
+            <li>Var parādīt praksē: ja ir SSTV audio .wav, to var palaist un dekodēt ar speciālu programmu (vai tiešsaistes dekoderi).</li>
+          </ul>
+        </div>
+        <div class="col examples">
+          <label>Parauga attēls (parauga SVG, lai vizuāli parādītu ideju):</label>
+          <!-- Simple illustrative SSTV-like image (not an actual SSTV decode) -->
+          <svg width="100%" height="160" viewBox="0 0 400 160" xmlns="http://www.w3.org/2000/svg" style="border-radius:8px;background:white">
+            <rect width="400" height="160" fill="#fff" rx="8"/>
+            <rect x="12" y="12" width="376" height="32" fill="#e8f3ff" rx="6"/>
+            <text x="20" y="34" font-size="14" fill="#204060">SSTV: attēla rindas tiek pārvērstas skaņas signālā</text>
+            <g transform="translate(12,52)">
+              <rect width="376" height="96" fill="#fff" rx="6" stroke="#eee"/>
+              <!-- color stripes to imitate scan lines -->
+              <rect x="6" y="6" width="364" height="16" fill="#f6b3b3"/>
+              <rect x="6" y="28" width="364" height="16" fill="#ffd59e"/>
+              <rect x="6" y="50" width="364" height="16" fill="#c1f0c1"/>
+              <rect x="6" y="72" width="364" height="16" fill="#bfe6ff"/>
+            </g>
+          </svg>
+          <p class="note">(Šis ir tikai vizuāls piemērs — īstie SSTV attēli tiek izgūti no audio signāla.)</p>
+        </div>
+      </div>
+
+      <p class="note">Ja vēlies, vari sagatavot īstu SSTV audio failu (.wav) un audiospēlēt klases priekšā — pastāsti, kā signāls pārvēršas attēlā (vienkāršiem vārdiem).</p>
+    </section>
+
+    <footer class="card">
+      <p class="note">Instrukcija skolotājam: atver šo failu pārlūkā (drag & drop vai File > Open). Lai demonstrācijas skanētu, ļauj skolēniem piedalīties — lūdz viņus minēt žanru, aprakstīt sajūtas un salīdzināt video variācijas.</p>
+      <div style="display:flex;gap:12px;justify-content:center;margin-top:8px">
+        <button onclick="showTips()">Ātrie padomi stundai</button>
+      </div>
+    </footer>
+  </main>
+
+  <script>
+    // helpers
+    function showTips(){ alert('Ātrie padomi:\n- Iesaisti skolēnus ar jautājumiem pēc katra demo.\n- Filmā demonstrē vispirms vienu mūziku, tad pārslēdz — lūdz skolēniem aprakstīt atšķirību.\n- SSTV izskaidro kā "skaņas -> attēls" principu.\n- Laiks: šādu stundu vari 30–40 min noturēt, atkarīgs no diskusijas intensitātes.'); }
+  </script>
+</body>
+</html>
